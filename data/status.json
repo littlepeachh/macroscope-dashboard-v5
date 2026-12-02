@@ -55,11 +55,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24249,
-      "started_at": "2026-12-02T14:05:25+08:00",
-      "finished_at": "2026-12-02T14:05:50+08:00",
+      "rows": 24258,
+      "started_at": "2026-12-03T01:34:48+08:00",
+      "finished_at": "2026-12-03T01:35:10+08:00",
       "latest_date": "20261202",
-      "total_cached_rows": 34241,
+      "total_cached_rows": 34252,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -87,17 +87,17 @@
         },
         "^IXIC": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "^GSPC": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "^DJI": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "DX-Y.NYB": {
@@ -107,69 +107,69 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1695,
+          "rows": 1694,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1695,
+          "rows": 1694,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34241
+      "cached_rows": 34252
     },
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-01T18:58:15+08:00",
-      "finished_at": "2026-12-01T19:07:28+08:00",
-      "latest_date": "20261127",
-      "total_cached_rows": 142,
+      "started_at": "2026-12-03T01:35:10+08:00",
+      "finished_at": "2026-12-03T01:44:24+08:00",
+      "latest_date": "20261130",
+      "total_cached_rows": 144,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261127",
+          "latest_date": "20261130",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)\"))",
@@ -179,7 +179,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261127",
+          "latest_date": "20261130",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)\"))",
@@ -188,11 +188,11 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261127",
-        "DGS10": "20261127"
+        "DGS2": "20261130",
+        "DGS10": "20261130"
       },
       "note": "DGS10独立抓取；DGS2失败不会阻止美国10年期国债收益率更新。",
-      "cached_rows": 142
+      "cached_rows": 144
     },
     "valuation": {
       "status": "success",
@@ -246,8 +246,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2026-12-02T14:07:33+08:00",
-      "finished_at": "2026-12-02T14:07:33+08:00",
+      "started_at": "2026-12-03T01:44:24+08:00",
+      "finished_at": "2026-12-03T01:44:24+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -309,7 +309,7 @@
       "latest_date": "20260720"
     }
   },
-  "updated_at": "2026-12-02T16:13:43+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "evening"
+  "updated_at": "2026-12-03T01:34:48+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }

@@ -56,8 +56,8 @@
     "market": {
       "status": "success",
       "rows": 24288,
-      "started_at": "2026-12-05T11:41:06+08:00",
-      "finished_at": "2026-12-05T11:41:30+08:00",
+      "started_at": "2026-12-06T11:18:59+08:00",
+      "finished_at": "2026-12-06T11:19:23+08:00",
       "latest_date": "20261204",
       "total_cached_rows": 34280,
       "symbols": {
@@ -161,8 +161,8 @@
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-05T11:41:30+08:00",
-      "finished_at": "2026-12-05T11:50:44+08:00",
+      "started_at": "2026-12-06T11:19:23+08:00",
+      "finished_at": "2026-12-06T11:28:37+08:00",
       "latest_date": "20261203",
       "total_cached_rows": 148,
       "source_details": {
@@ -249,8 +249,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2026-12-05T11:50:44+08:00",
-      "finished_at": "2026-12-05T11:50:44+08:00",
+      "started_at": "2026-12-06T11:28:37+08:00",
+      "finished_at": "2026-12-06T11:28:37+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -312,7 +312,7 @@
       "latest_date": "20260720"
     }
   },
-  "updated_at": "2026-12-06T02:56:57+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "evening"
+  "updated_at": "2026-12-06T11:18:59+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }

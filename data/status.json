@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-15T01:14:58+08:00",
-      "finished_at": "2026-12-15T01:15:14+08:00",
+      "started_at": "2026-12-15T15:55:44+08:00",
+      "finished_at": "2026-12-15T15:56:03+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-15T01:15:14+08:00",
-      "finished_at": "2026-12-15T01:15:16+08:00",
+      "started_at": "2026-12-15T15:56:03+08:00",
+      "finished_at": "2026-12-15T15:56:05+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5020,
       "latest_date": "20261113",
@@ -283,9 +283,9 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-14T10:11:03+08:00",
-      "finished_at": "2026-12-14T10:11:06+08:00",
-      "latest_date": "20261208",
+      "started_at": "2026-12-15T15:56:05+08:00",
+      "finished_at": "2026-12-15T15:56:07+08:00",
+      "latest_date": "20261209",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
       "cached_rows": 300
@@ -309,7 +309,7 @@
       "latest_date": "20260720"
     }
   },
-  "updated_at": "2026-12-15T13:36:16+08:00",
+  "updated_at": "2026-12-15T15:55:44+08:00",
   "overall_status": "partial",
-  "last_update_mode": "close"
+  "last_update_mode": "evening"
 }

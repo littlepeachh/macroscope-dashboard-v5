@@ -55,9 +55,9 @@
     },
     "market": {
       "status": "success",
-      "rows": 24482,
-      "started_at": "2026-12-24T23:54:09+08:00",
-      "finished_at": "2026-12-24T23:54:30+08:00",
+      "rows": 24484,
+      "started_at": "2026-12-25T10:38:55+08:00",
+      "finished_at": "2026-12-25T10:39:18+08:00",
       "latest_date": "20261224",
       "total_cached_rows": 34478,
       "symbols": {
@@ -147,12 +147,12 @@
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1710,
+          "rows": 1711,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1710,
+          "rows": 1711,
           "source": "Yahoo Finance / yfinance"
         }
       },
@@ -161,8 +161,8 @@
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-24T10:45:21+08:00",
-      "finished_at": "2026-12-24T10:54:35+08:00",
+      "started_at": "2026-12-25T10:39:18+08:00",
+      "finished_at": "2026-12-25T10:48:32+08:00",
       "latest_date": "20261222",
       "total_cached_rows": 174,
       "source_details": {
@@ -246,8 +246,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2026-12-24T23:55:56+08:00",
-      "finished_at": "2026-12-24T23:55:56+08:00",
+      "started_at": "2026-12-25T10:48:32+08:00",
+      "finished_at": "2026-12-25T10:48:32+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -309,7 +309,7 @@
       "latest_date": "20260720"
     }
   },
-  "updated_at": "2026-12-25T01:26:48+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "evening"
+  "updated_at": "2026-12-25T10:38:55+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }

@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-26T01:23:27+08:00",
-      "finished_at": "2026-12-26T01:23:44+08:00",
+      "started_at": "2026-12-26T16:33:48+08:00",
+      "finished_at": "2026-12-26T16:34:38+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -29,16 +29,18 @@
             "source": "东方财富 / AKShare"
           },
           "cpi": {
-            "status": "success",
-            "rows": 171,
-            "source": "东方财富 / AKShare"
+            "status": "failed",
+            "error": "所有CPI源均失败"
           }
         },
         "messages": [
           "货币供应量: AttributeError('macro_china_money_supply 已在 1.20.42 更名为 macro_china_money_supply_em，请改用 ak.macro_china_money_supply_em；参数与返回的列也可能有调整，用 ak.interface_info(\"macro_china_money_supply_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename')",
           "M2同比备用源: AttributeError('macro_china_m2_yearly 已在 1.20.42 移除，原因与替代接口见更新日志 https://akshare.akfamily.xyz/changelog.html#v1-20-42')",
           "社会融资规模: AttributeError('macro_china_shrzgm 已在 1.20.42 更名为 macro_china_social_financing，请改用 ak.macro_china_social_financing；参数与返回的列也可能有调整，用 ak.interface_info(\"macro_china_social_financing\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename')",
-          "人民银行社融存量部分年份失败: 2022: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2022ntjsj/shrzgm/index.html') | 2023: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2023ntjsj/shrzgm/index.html') | 2024: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2024ntjsj/shrzgm/index.html') | 2025: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2025ntjsj/shrzgm/index.html')"
+          "人民银行社融存量部分年份失败: 2022: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2022ntjsj/shrzgm/index.html') | 2023: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2023ntjsj/shrzgm/index.html') | 2024: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2024ntjsj/shrzgm/index.html') | 2025: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2025ntjsj/shrzgm/index.html')",
+          "CPI: ChunkedEncodingError(ProtocolError('Response ended prematurely'))",
+          "CPI同比备用源: AttributeError('macro_china_cpi_yearly 已在 1.20.42 移除，原因与替代接口见更新日志 https://akshare.akfamily.xyz/changelog.html#v1-20-42')",
+          "CPI环比备用源: AttributeError('macro_china_cpi_monthly 已在 1.20.42 移除，原因与替代接口见更新日志 https://akshare.akfamily.xyz/changelog.html#v1-20-42')"
         ]
       },
       "cached_rows": 171
@@ -46,8 +48,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-26T01:23:44+08:00",
-      "finished_at": "2026-12-26T01:23:46+08:00",
+      "started_at": "2026-12-26T16:34:38+08:00",
+      "finished_at": "2026-12-26T16:34:40+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5020,
       "latest_date": "20261113",
@@ -309,7 +311,7 @@
       "latest_date": "20260720"
     }
   },
-  "updated_at": "2026-12-26T10:26:03+08:00",
-  "overall_status": "success",
-  "last_update_mode": "global"
+  "updated_at": "2026-12-26T16:33:48+08:00",
+  "overall_status": "partial",
+  "last_update_mode": "macro"
 }
